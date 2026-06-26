@@ -1,0 +1,25 @@
+Package: SimSI
+Title: Simulation of Social Interactions
+Version: 0.0.0.9000
+Authors: CodeSimSI
+Maintainer: CodeSimSI <dbreview26@gmail.com>
+Description: Simulation social interaction on aquaculture breeding programs
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Imports: 
+    data.table,
+    MASS,
+    mvtnorm,
+    optiSel,
+    sqldf,
+    tidyr,
+    dplyr,
+    tidytable
+Suggests: 
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr
+URL: 
+BugReports: 
